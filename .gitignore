@@ -1,0 +1,18 @@
+# Залежності Node.js
+node_modules/
+
+# Збірки та кеш
+dist/
+build/
+.vite/
+
+# Змінні середовища та локальні конфіги
+.env
+backend/.env
+frontend/.env
+
+# Системні файли та логи
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
