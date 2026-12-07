@@ -13,6 +13,6 @@
 ### 1. Клонування репозиторію
 
 ```bash
-git clone <https://github.com/S4hs4/request-tracker.git)>
+git clone <https://github.com/S4hs4/request-tracker.git>
 cd request-tracker
 ```
